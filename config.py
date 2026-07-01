@@ -45,8 +45,8 @@ ENGLISH_COLUMN_MAP = {
     GENDER_COL: "gender",
     TARGET: "suicidal_ideation_past_12m",
     SLEEP_COL: "avg_sleep_hours",
-    EXERCISE_COL: "physical_activity_outside_school",
-    LEISURE_COL: "free_time_satisfaction",
+    EXERCISE_COL: "weekly_exercise_minutes_outside_pe",
+    LEISURE_COL: "leisure_satisfaction_past_12m",
     PARENT_VIOLENCE: "parental_abuse_verbal_or_physical",
     PEER_VIOLENCE: "peer_violence_exposure",
     ONLINE_VIOLENCE: "online_violence_exposure",
@@ -55,7 +55,10 @@ ENGLISH_COLUMN_MAP = {
     PSYCH_ITEMS[2]: "self_sad_or_depressed_without_reason",
     PSYCH_ITEMS[3]: "self_feels_worthy_person",
     PSYCH_ITEMS[4]: "self_has_many_strengths",
-    PSYCH_ITEMS[5]: "self_little_to_be_proud_of",
+    PSYCH_ITEMS[5]: "self_little_to_be_proud_of_r",
+    "문34/44) 가정^ 학교^ 사회 등에서 나의 인권 존중 정도_1)가정": "perceived_rights_respect_home",
+    "문34/44) 가정^ 학교^ 사회 등에서 나의 인권 존중 정도_2)학교": "perceived_rights_respect_school",
+    "문34/44) 가정^ 학교^ 사회 등에서 나의 인권 존중 정도_4)인터넷과 같은 온라인 공간": "perceived_rights_respect_online",
 }
 
 LIKERT_LABELS = {
@@ -81,4 +84,11 @@ FREE_TIME_LABELS = {
     2: "somewhat_dissatisfied",
     3: "somewhat_satisfied",
     4: "very_satisfied",
+}
+
+RIGHTS_RESPECT_LABELS = {
+    1: "not_respected_at_all",
+    2: "mostly_not_respected",
+    3: "mostly_respected",
+    4: "highly_respected",
 }

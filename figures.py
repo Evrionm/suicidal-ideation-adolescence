@@ -222,10 +222,10 @@ def make_figure_3(df: pd.DataFrame) -> None:
     ideation_order = ["none", "sometimes", "often"]
     ideation_labels = {"none": "None", "sometimes": "Sometimes", "often": "Often"}
 
-    plot_df["exercise_label"] = pd.to_numeric(plot_df["physical_activity_outside_school"], errors="coerce").map(
+    plot_df["exercise_label"] = pd.to_numeric(plot_df["weekly_exercise_minutes_outside_pe"], errors="coerce").map(
         exercise_labels
     )
-    plot_df["free_time_label"] = plot_df["free_time_satisfaction"].map(leisure_labels)
+    plot_df["free_time_label"] = plot_df["leisure_satisfaction_past_12m"].map(leisure_labels)
 
     exercise_group = _prop_by_gender(plot_df, "exercise_label")
     leisure_group = _prop_by_gender(plot_df, "free_time_label")
@@ -307,7 +307,7 @@ def make_figure_4(df: pd.DataFrame) -> None:
         "self_sad_or_depressed_without_reason",
         "self_feels_worthy_person",
         "self_has_many_strengths",
-        "self_little_to_be_proud_of",
+        "self_little_to_be_proud_of_r",
     ]
     item_labels = {
         "self_lonely_without_reason": "Lonely without reason",
@@ -315,7 +315,7 @@ def make_figure_4(df: pd.DataFrame) -> None:
         "self_sad_or_depressed_without_reason": "Sad/depressed without reason",
         "self_feels_worthy_person": "Feels worthy",
         "self_has_many_strengths": "Has many strengths",
-        "self_little_to_be_proud_of": "Little to be proud of",
+        "self_little_to_be_proud_of_r": "Little to be proud of",
     }
 
     plot_df = df.copy()

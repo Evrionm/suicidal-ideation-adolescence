@@ -140,7 +140,7 @@ def _make_english_dataset(df: pd.DataFrame) -> pd.DataFrame:
     english["suicidal_ideation_past_12m"] = english["suicidal_ideation_past_12m"].map(
         config.SUICIDAL_IDEATION_LABELS
     )
-    english["free_time_satisfaction"] = english["free_time_satisfaction"].map(config.FREE_TIME_LABELS)
+    english["leisure_satisfaction_past_12m"] = english["leisure_satisfaction_past_12m"].map(config.FREE_TIME_LABELS)
 
     for item in [
         "self_lonely_without_reason",
@@ -148,10 +148,18 @@ def _make_english_dataset(df: pd.DataFrame) -> pd.DataFrame:
         "self_sad_or_depressed_without_reason",
         "self_feels_worthy_person",
         "self_has_many_strengths",
-        "self_little_to_be_proud_of",
+        "self_little_to_be_proud_of_r",
     ]:
         if item in english.columns:
             english[item] = english[item].map(config.LIKERT_LABELS)
+
+    for item in [
+        "perceived_rights_respect_home",
+        "perceived_rights_respect_school",
+        "perceived_rights_respect_online",
+    ]:
+        if item in english.columns:
+            english[item] = english[item].map(config.RIGHTS_RESPECT_LABELS)
 
     return english
 
