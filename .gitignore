@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/
+
+rawdata_encoded.csv
+variable_selection.csv
+variable_selection.xlsx
+variable selection.xlsx
+processed_data.csv
+processed_data_english.csv
+ordinal_logit_*.csv
+gender_item_tests.csv
+figure_*.png
+*.csv
+*.xlsx
+*.xls
+*.sav
+*.dta
+*.parquet
+*.feather
+*.docx
+*.png
